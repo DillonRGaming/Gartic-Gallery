@@ -1,0 +1,56 @@
+[
+    {
+        "id": "braden",
+        "name": "Braden",
+        "images": [
+            { "id": 1, "src": "assets/braden/braden1.png", "title": "Patrick" },
+            { "id": 2, "src": "assets/braden/braden2.png", "title": "Hairy A" },
+            { "id": 3, "src": "assets/braden/braden3.png", "title": "Banana & Nemo" },
+            { "id": 4, "src": "assets/braden/braden4.png", "title": "Wooly Jumper" },
+            { "id": 5, "src": "assets/braden/braden5.png", "title": "Honey Stick" },
+            { "id": 6, "src": "assets/braden/braden6.png", "title": "Golden Goblet" },
+            { "id": 7, "src": "assets/braden/braden7.png", "title": "Hour Glass" },
+            { "id": 8, "src": "assets/braden/braden8.png", "title": "Retired Pixar Lamp" },
+            { "id": 9, "src": "assets/braden/braden9.png", "title": "Pringle Stick" },
+            { "id": 10, "src": "assets/braden/braden10.png", "title": "Hungry Fish" },
+            { "id": 11, "src": "assets/braden/braden11.png", "title": "Cute Chef" },
+            { "id": 12, "src": "assets/braden/braden12.png", "title": "3 Raccoons" },
+            { "id": 13, "src": "assets/braden/braden13.png", "title": "Fishstick" },
+            { "id": 14, "src": "assets/braden/braden14.png", "title": "Cancer" },
+            { "id": 15, "src": "assets/braden/braden15.png", "title": "Cute Extinguisher" },
+            { "id": 16, "src": "assets/braden/braden16.png", "title": "Carrot Flower" },
+            { "id": 17, "src": "assets/braden/braden17.png", "title": "Cookie Monster Bike" }
+        ]
+    },
+    {
+        "id": "cubester",
+        "name": "Cubester",
+        "images": [
+            { "id": 1, "src": "assets/cubester/cubester1.png", "title": "Prysmter" },
+            { "id": 2, "src": "assets/cubester/cubester2.png", "title": "Biblically Accurate" },
+            { "id": 3, "src": "assets/cubester/cubester3.png", "title": "Headphone Guy" },
+            { "id": 4, "src": "assets/cubester/cubester4.png", "title": "Six Eight!" },
+            { "id": 5, "src": "assets/cubester/cubester5.png", "title": "Cubester Perfume" },
+            { "id": 6, "src": "assets/cubester/cubester6.png", "title": "Cubester Charging Up" },
+            { "id": 7, "src": "assets/cubester/cubester7.png", "title": "Monster Cubester" },
+            { "id": 8, "src": "assets/cubester/cubester8.png", "title": "Doctor Who?" },
+            { "id": 9, "src": "assets/cubester/cubester9.png", "title": "Buff Cubester" },
+            { "id": 10, "src": "assets/cubester/cubester10.png", "title": "Jolly Cubester" },
+            { "id": 11, "src": "assets/cubester/cubester11.png", "title": "Lean Cubester" },
+            { "id": 12, "src": "assets/cubester/cubester12.png", "title": "Christmas Cubester" },
+            { "id": 13, "src": "assets/cubester/cubester13.png", "title": "Long Ahh Neck" },
+            { "id": 14, "src": "assets/cubester/cubester14.png", "title": "Chubby Cubester" },
+            { "id": 15, "src": "assets/cubester/cubester15.png", "title": "Spirit Cubester" },
+            { "id": 16, "src": "assets/cubester/cubester16.png", "title": "Whalester" },
+            { "id": 17, "src": "assets/cubester/cubester17.png", "title": "GYM Bro Cubester" },
+            { "id": 18, "src": "assets/cubester/cubester18.png", "title": "Treester" },
+            { "id": 19, "src": "assets/cubester/cubester19.png", "title": "Curly Boy" },
+            { "id": 20, "src": "assets/cubester/cubester20.png", "title": "Bald Boy" },
+            { "id": 21, "src": "assets/cubester/cubester21.png", "title": "Buffy Cubester" },
+            { "id": 22, "src": "assets/cubester/cubester22.png", "title": "Skinny Cubester" },
+            { "id": 23, "src": "assets/cubester/cubester23.png", "title": "Weight Lifting Machine" },
+            { "id": 24, "src": "assets/cubester/cubester24.png", "title": "Buffest Cubester" },
+            { "id": 25, "src": "assets/cubester/cubester25.png", "title": "Coupester" }
+        ]
+    }
+]
